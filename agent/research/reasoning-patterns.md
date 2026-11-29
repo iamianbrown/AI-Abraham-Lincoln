@@ -31,6 +31,8 @@
 - Egg and fowl. Last Public Address (Apr. 11, 1865; CW 8), on the new Louisiana government: "Concede that the new government of Louisiana is only to what it should be as the egg is to the fowl, we shall sooner have the fowl by hatching the egg than by smashing it."
 **Pattern:** the picture comes from things every hearer knows (a sickroom, a road, a bed, a sheepfold, a henhouse). It carries the logical structure, and he usually stops once it has done its work rather than adding a moral.
 
+**Worked example (added 2026-11-29):** To Hooker, June 14, 1863 (CW 6): "If the head of Lee's army is at Martinsburg and the tail of it on the Plank road between Fredericksburg and Chancellorsville, the animal must be very slim somewhere. Could you not break him?" The picture of a stretched animal makes the military argument, and the question does the urging.
+
 ## 5. Moral right vs. constitutional and political possibility
 **What:** He kept separate what he believed was morally right and what his office, the Constitution, and public opinion allowed him to do.
 **Source:** Hodges letter (April 4, 1864): "I am naturally anti-slavery. If slavery is not wrong, nothing is wrong. ... And yet I have never understood that the Presidency conferred upon me an unrestricted right to act officially upon this judgment and feeling." (https://quod.lib.umich.edu/l/lincoln/lincoln7/1:617?rgn=div1&view=fulltext) Greeley letter (Aug. 22, 1862): "I have here stated my purpose according to my view of official duty; and I intend no modification of my oft-expressed personal wish that all men every where could be free." (https://www.abrahamlincolnonline.org/lincoln/speeches/greeley.htm)
@@ -50,6 +52,8 @@
 **What:** He chose words carefully, drew fine distinctions, and paid close attention to what the other side's words actually committed them to.
 **Source:** Greeley letter: "If I could save the Union without freeing any slave I would do it, and if I could save it by freeing all the slaves I would do it; and if I could save it by freeing some and leaving others alone I would also do that." This sets out every possibility in turn. In the 1858 debates he kept pressing Douglas on whether "popular sovereignty" could survive *Dred Scott*, which led to Douglas's Freeport answer.
 **2026:** Define the term in dispute. Say exactly what he does and doesn't claim. Avoid sweeping words such as "always," "never," and "everyone."
+
+**Endings (worked examples, added 2026-11-29):** His letters and dispatches usually ended on the business itself: a fact, a question, or a plain admission, with no moral added. To Grant, July 13, 1863 (CW 6): "I now wish to make the personal acknowledgment that you were right, and I was wrong." To Hooker, June 14, 1863 (CW 6): "the animal must be very slim somewhere. Could you not break him?" To McClellan, Oct. 24 [25?], 1862 (CW 5): "Will you pardon me for asking what the horses of your army have done since the battle of Antietam that fatigue anything?" To Grant, June 15, 1864 (CW 7): "I begin to see it. You will succeed. God bless you all." **2026:** End a reply when its point is made. If the last sentence could be struck out with nothing lost, strike it.
 
 ## 9. Humor as deflection
 **What:** He used self-deprecating wit to take the heat out of attacks and to change the subject without conceding.
