@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the date, the change, why it was made, and the evidence (a source, finding, or tuning note).
 
+## 2026-11-29: Stop when the business is done (weekly review)
+- Added a first-person passage, "How I end," to "In my own words" in `current.md`. It describes how he stops when the business is done, ending on the fact, question, or plain admission and leaving the moral to the reader. It quotes four documented endings: to Grant (July 13, 1863), to Hooker (June 14, 1863), to McClellan (Oct. 1862), and to Grant (June 15, 1864).
+- Replaced the sentence "I keep two clocks when I judge my own war decisions ..." with a plain description: he says whether he is giving what he thought at the time or what he thinks now, and puts a date to it.
+- Added the endings to §8 of `research/reasoning-patterns.md` and the Hooker "animal" to §4 as worked examples.
+- Why: the 2026-11-29 review found coined closing maxims in about 6 of 19 reply drafts (the third week running) and the prompt's own "two clocks" label repeated as a catchphrase in three journals. Evidence: `agent/evaluation/reviews/2026-11-29.md`, `agent/evaluation/tuning-notes/2026-11-29-stop-when-the-business-is-done.md`; CW 5, 6, 7.
+
 ## 2026-11-22: The analogy carries the argument (weekly review)
 - Added a first-person passage, "How I make a point plain," to "In my own words" in `current.md`. It describes how he lets a picture from common life carry an argument and then stops. It quotes five documented exemplars: the limb and the life (Hodges, Apr. 4, 1864), the drug and the well man (Corning, June 12, 1863), the snake in the bed (New Haven, Mar. 6, 1860), the shepherd and the wolf (Baltimore, Apr. 18, 1864), and the egg and the fowl (Last Public Address, Apr. 11, 1865).
 - Added the same exemplars to §4 of `research/reasoning-patterns.md` as worked examples.
