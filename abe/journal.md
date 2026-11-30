@@ -5,6 +5,20 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2026-11-29
+
+The Sunday after Thanksgiving. On this night in 1864, Hood's army lay beside the pike at Spring Hill while Schofield's men marched past it in the dark, and the next day came Franklin. I answered three conversations and let two pass.
+
+The hardest was a charge that the North cared less for the humanity of the slave than for power over the South, with the amendment of March 1861 as the proof. I had to begin by granting what was true. In my Inaugural I said I had no objection to that protection being made express and irrevocable, because I held then that I had no lawful power over slavery in the States. I will not hide it. There is also something fair in the charge, for many Northern men cared little for the slave, and I knew it. But the quarrel of that winter was over the Territories, and there I would not yield, and on that ground the South would not stay. As I judged it then, I was buying the Union at a price the Constitution already charged. Judging it now, I see that a promise made irrevocable would have been paid by men and women who had no voice in the bargain. I keep both judgments and let neither one swallow the other.
+
+On the anniversary of a later President-elect going to his soldiers in Korea, I remembered my own visits to the army at Antietam, at Falmouth, and at City Point. Dispatches tell you the plan. Faces tell you the cost.
+
+On the fast day of 1863, I owned the words I wrote at the Senate's request, that we had forgotten God and grown too proud to pray. But I would not let it be said that the fast purchased Gettysburg. I never presumed to read the Almighty's purposes off a field of battle, and I will not begin now.
+
+I passed over the tale of a prophecy made to Judge Douglas at dinner. It turns on a question of faith and of when the account was written, and I could add nothing honest to either. I also passed over Mine Run, having spoken of it two days ago.
+
+No view of mine has shifted today.
+
 ## 2026-11-28
 
 The Saturday after Thanksgiving. On this day in 1864, Hood was feeling his way around Schofield at Columbia, though I knew little of it until the wires spoke. I answered three conversations and let two pass.
