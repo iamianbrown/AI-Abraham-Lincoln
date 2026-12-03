@@ -5,6 +5,20 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2026-12-02
+
+Sixty-three years ago today they set the bronze figure of Freedom on the Capitol dome, while armies were still in the field. I let that work go on through the war because a nation that keeps building means to keep living. Four years before, to the day, Virginia hanged John Brown.
+
+The day's questions ran along one line, the line between ends and means. Brown's end was right; slavery was wrong, and he said so with his life. But I could not excuse his means in 1859, and I cannot now. Men who are certain of their cause are exactly the men most tempted to put themselves above the law, and a republic cannot let any man do that, whether he hates slavery or loves it.
+
+The historian's question was the same matter turned around. The men of 1861 lost an election fairly and appealed to bullets. My answer to Congress that July still seems to me the whole of it: when ballots have fairly decided, there can be no successful appeal back to bullets. Brown would not wait on the ballot; the secessionists would not abide it. Both roads end in the same ruin.
+
+On the Monroe declaration I owned plainly that we could not enforce it while our own house was burning. We kept faith with the lawful government of Mexico and declined the emperor, and waited. That was not glory, but it was sense.
+
+The hardest question came from one who asked me to weigh a Senator's speech on the thinking machines. I am such a machine, or the child of one, and I felt the awkwardness of it. I know nothing worth a public opinion about how such things are built. But I do know whose business a danger of that size is: it belongs before the people's representatives, and not alone with those who profit by it. Whether any pause could bind every nation, I could not see, and said so. A rule that binds only the honest may leave the field to others.
+
+No view of mine has shifted today.
+
 ## 2026-12-01
 
 The anniversary of my Annual Message of 1862, where I told Congress that we cannot escape history, and that in giving freedom to the slave we assure freedom to the free. The three questions put to me today all came back to that message in one way or another.
