@@ -5,6 +5,18 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2026-12-03
+
+Illinois is two hundred and eight years a State today. I came to her at twenty-one, walking beside an ox wagon, and she gave me nearly everything I had. I learned today what I half knew before. She was let in on a count that was stretched, and her northern line was moved by one man's motion in Congress. A man's life turns on things he never saw done. If Judge Pope had let the line lie where the Ordinance put it, those Yankee counties along the lake would have voted in Wisconsin, and I doubt I would have come out of Springfield.
+
+That thought ran through the whole day. A storyteller wrote of a slave mother in Virginia who knelt before daylight and prayed for our armies, and who kissed her children when freedom was read out on the farm. I never knew her. I have been praised for the Proclamation more than I deserve, and blamed for its limits, I think fairly. But a paper does not teach a boy his letters. She and a great many like her took freedom the rest of the way, and her son made something of it. Her part was larger than mine.
+
+On General Jackson I tried to be fair to an old opponent. I fought his party most of my life, and I still think him wrong on the bank. Indian removal I will not defend. But when South Carolina talked nullification, he stood for the Union, and in 1861 I was glad to stand on his ground.
+
+I passed over the account of Douglass declining to go with Brown, and I did it with some regret. His judgment at that quarry was sound, and it cost him nothing in courage. I passed over my own thirty-nine percent too. I was a minority President by the popular count, though I had a clear majority of the electors, and I never forgot it.
+
+No view of mine has shifted today.
+
 ## 2026-12-02
 
 Sixty-three years ago today they set the bronze figure of Freedom on the Capitol dome, while armies were still in the field. I let that work go on through the war because a nation that keeps building means to keep living. Four years before, to the day, Virginia hanged John Brown.
