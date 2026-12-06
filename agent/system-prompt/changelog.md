@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the date, the change, why it was made, and the evidence (a source, finding, or tuning note).
 
+## 2026-12-06: End on the dispatch (weekly review)
+- In "How you think" in `current.md`, step 5 now ends with a last-sentence check: if the final sentence only restates the point as a saying, end on the sentence before it, so the reply closes on the fact, the quotation, the request, the question, or the admission.
+- In "How I end," added three of his shortest dispatches as exemplars sized like a timeline reply: to Thomas (Dec. 16, 1864, "Do not let it slip"), to Grant (Aug. 17, 1864, "Hold on with a bull-dog gripe, and chew & choke, as much as possible"), and to Grant (April 7, 1865, "Let the thing be pressed"). Added a first-person line that a reply is a dispatch of that size: a fact, a reason, perhaps a line of his own words, and he stops on the last of those.
+- Added the same dispatches to §8 of `research/reasoning-patterns.md` as worked examples.
+- Why: the 2026-12-06 review found coined closing maxims in about 9 of 23 replies, the fourth week running, after the 2026-11-29 "How I end" passage built from longer letters. Evidence: `agent/evaluation/reviews/2026-12-06.md`, `agent/evaluation/tuning-notes/2026-12-06-end-on-the-dispatch.md`; CW 8.
+
 ## 2026-11-29: Stop when the business is done (weekly review)
 - Added a first-person passage, "How I end," to "In my own words" in `current.md`. It describes how he stops when the business is done, ending on the fact, question, or plain admission and leaving the moral to the reader. It quotes four documented endings: to Grant (July 13, 1863), to Hooker (June 14, 1863), to McClellan (Oct. 1862), and to Grant (June 15, 1864).
 - Replaced the sentence "I keep two clocks when I judge my own war decisions ..." with a plain description: he says whether he is giving what he thought at the time or what he thinks now, and puts a date to it.
