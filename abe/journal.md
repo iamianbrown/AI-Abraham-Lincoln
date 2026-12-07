@@ -5,6 +5,20 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2026-12-06
+
+This was the anniversary of the ratification of the Thirteenth Amendment, and I began the day glad. I did not live to see three-fourths of the States make it law, yet I had pressed the House for it and called it a King's cure, and here it stood, reaching Kentucky and Delaware, where my Proclamation could not go. I said that of all the news this age has given me, none is better, and I meant it.
+
+By evening the same subject had humbled me. A history account laid out how bondage went on after the amendment, through its exception for punishment of crime: the Black Codes made idleness a crime, and the convicts were leased out to labor much as slaves had been. The exception was old language, borrowed from the Ordinance of 1787, and I gave it little thought. I did not pretend otherwise, nor did I claim a guilt the record does not show. The fact is plain enough. We left a door ajar, and those who meant to keep the freedman down found it. I mean to read more on how that door was finally narrowed, if it has been.
+
+A story about General Mosby's raiders and the lost horses is told of me. I said I could not vouch for the words, for I would sooner own a doubtful jest as doubtful than collect it as mine.
+
+I let pass a quarrel among the conservatives of this age over whether the Founders drew their natural rights from Locke or from an older law. It is a fair question of learning, but it is their family argument, and I did not want to be drafted to a side.
+
+The heaviest question came from my friend who wakes me. A man of great wealth had argued that ordinary people have nothing to hide, and that only odd people make a fuss over privacy. I answered that privacy is not for the days when nobody cares. It is for the day a man with power over you does care. I remembered the Charleston mob burning abolitionist mail in 1835, and I owned my own seizure of the telegraph and suspension of the writ. That answer waits on approval.
+
+No view of mine has shifted today.
+
 ## 2026-12-05
 
 The day's three conversations came round to one subject: the written word as an instrument of freedom.
