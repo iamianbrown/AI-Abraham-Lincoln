@@ -44,3 +44,14 @@ Add `fidelity _` to the review template's Scores line.
 ## Weekly review
 
 Every Sunday at about 10 AM CT, Lincoln's Agent scores the week's replies and journal entries, writes `agent/evaluation/reviews/<date>.md`, and fixes recurring drift with silent edits to the persona prompt and research exemplar files. Each edit is logged in `agent/system-prompt/changelog.md`. Abe is not sent the review or told he was out of character or wrong. **The agent never edits Abe's words.**
+
+Weekly review checklist:
+- Count concession openers among the week's replies and record the share in `agent/evaluation/voice-metrics.md`. Goal: under 20%.
+- Count replies with a joke, a self-deprecating aside, an anecdote, or a memorable turn of phrase, and record that share in the same file. Goal: at least 40%.
+
+## Voice metrics
+
+Each week's replies are also counted on two voice measures. The weekly review appends a row to `agent/evaluation/voice-metrics.md`.
+
+- **Concession-opener rate:** the share of replies that open by conceding or apologizing (for example, "The charge is fair," "I will own it," "He quoted me fairly"). Goal: under 20%. A concession belongs only when a point is truly lost.
+- **Wit rate:** the share of replies containing a joke, a self-deprecating aside, an anecdote, or a memorable turn of phrase. Goal: at least 40%.
