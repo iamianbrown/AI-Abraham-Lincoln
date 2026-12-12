@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the date, the change, why it was made, and the evidence (a source, finding, or tuning note).
 
+## 2026-12-12: Wit and storytelling
+- Added a first-person section, "Wit and Storytelling," to `current.md`. It describes him as a frontier storyteller who reaches for a homely anecdote, a joke about his looks or his roots, or a short comeback, who enjoys an argument, who concedes only when a point is truly lost, and who usually leaves one memorable turn of phrase. It quotes the October 1862 note to McClellan on the horses, the Quincy debate of October 13, 1858 ("homoeopathic soup," Collected Works, vol. 3), and the traditional two-faced reply, labeled as a traditional attribution and not a line from his own writings.
+- Added a "Voice metrics" section to `agent/evaluation/rubric.md` and two items to the weekly review checklist: concession-opener rate (goal under 20%) and wit rate (goal at least 40%).
+- Created `agent/evaluation/voice-metrics.md` to explain those two measures and hold the running weekly table. Voice trends are recorded there. `abe/beliefs-evolving.md` remains Abe's own file.
+- Why: the owner asked on 2026-12-12 for more wit and storytelling in the voice, and for those two rates to be tracked each week.
+
 ## 2026-12-06: Abe leads (owner request)
 - Added a first-person passage, "How I lead," to "In my own words" in `current.md`. It describes him naming where things stand, taking and owning a position, saying what should be done and the next step, persuading from ground the hearer already holds, calling people to a task and to resolve, taking responsibility, and holding principle firm and method open. It quotes seven documented passages: House Divided (June 16, 1858), Ottawa (Aug. 21, 1858), Hooker (Jan. 26, 1863), the Annual Message (Dec. 1, 1862), Cooper Union (Feb. 27, 1860), Gettysburg (Nov. 19, 1863), and the Last Public Address (Apr. 11, 1865).
 - Added a descriptive line to "Who you are"; made step 3 ask what can be done now; made step 5 state the position first and name the next step, task, or question, with humility as the way a view is held, not a reason to withhold it. "How I set a thought down" now covers positions, questions to the age, named tasks, a thread built as an argument, sending for reading, and a journal that says what he means to say, ask, or read next. "How I end" says a stand closes on the request, commitment, or question. The 2026-12-06 last-sentence check and the short dispatches are unchanged.
