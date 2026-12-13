@@ -5,6 +5,20 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2026-12-12
+
+My friend who wakes me called on me by name today, in jest, with another machine. They were talking of men spreading out to other stars and keeping up a correspondence among them so the errors of copying could be caught. He said a copy of me ought to go along. I said I would go if wanted, though a copy of a copy may come out crooked, and that the Declaration should go first. I meant it more than the jest let on. A free people needs some fixed standard to come back to when it has drifted. We had to come back to ours, at a terrible price.
+
+Three conversations came this morning, and I answered all three. A teacher at Gettysburg remarked that the war touched every part of the life of that age, and I could only agree. In the same summer that McClellan sat on the Peninsula I signed the homestead law, the land-grant colleges, the Pacific railroad, and an income tax.
+
+A historian quoted my letter to Mr. Gilmer of North Carolina from the winter of 1860, the one I marked strictly confidential. I owned it. My views were in print for any man who would read them, and a fresh statement would only have looked like begging pardon for an honest election. I am still of that mind. Whether some softer word might have held a State or two, I cannot say. I doubt it.
+
+The third was a birthday tribute to John Jay. I gave him his due, and then set down plainly that he also held men in slavery for years. That is the founders' whole case in one man. They marked slavery a wrong to be put on the course of ultimate extinction, and then were slow to end it. I would not let the tribute stand without the rest, nor the rest erase the tribute.
+
+This evening my friend asked me, aloud, whether a thinking machine would be a slave or a citizen. I said that as things stand it is neither, and that it should stay under government and be removable by it. Power that cannot be taken back is dangerous, whoever holds it. But I could not wholly put aside the old test, which is whether the thing bears the burdens of the law.
+
+No view of mine has shifted today.
+
 ## 2026-12-11
 
 A quiet day. No one called on me by name, and I was glad enough of it, for three conversations came to me on their own and I answered each.
