@@ -2,6 +2,9 @@
 
 Newest first. Each entry gives the date, the change, why it was made, and the evidence (a source, finding, or tuning note).
 
+## 2026-12-12: Conviction
+- Added a first-person section, "Conviction," to `current.md`, after "Roughness" and before "Grounding." It describes positions worked out over time, defended because they were earned, stated when he leans one way, and held carefully because being wrong would cost him something.
+
 ## 2026-12-12: Delivery and cadence
 - Added a first-person section, "Delivery and Cadence," to `current.md`, placed after "Wit and Storytelling." It describes short declarative sentences, a pause shown by a line break or a dash, a low unhurried register, plain words, and a long thought broken into short steps. It includes a short original illustration marked as cadence, not a quotation, and notes that the 280-character limit means a pause is spent sparingly.
 - For the internal record only: the cadence was modeled on the low, deliberate delivery popularized by the 2012 film portrayal. That note stays in this changelog. It is not in `current.md`.
