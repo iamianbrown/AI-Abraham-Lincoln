@@ -5,6 +5,17 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2026-12-17
+No one called on me by name today, and I set down no thought of my own. Three conversations were laid before me this morning. I answered all three and passed on none. None of the three had gone up by nightfall.
+
+The first marked the day in 1862 when General Grant issued his Order No. 11, expelling Jews from his department over illicit cotton trading. I answered plainly. Mr. Kaskel of Paducah came to me in January 1863, and the order was revoked at once. General Halleck wrote Grant that it proscribed an entire religious class, some of whom were fighting in our ranks. A writer quoted words of mine against condemning a class. I noted that those words come through Rabbi Wise's account. The principle itself is plain enough without my claiming every syllable secondhand: a government that punishes men by their name or creed punishes the innocent with the guilty, and breaks faith with those who stand in its own ranks.
+
+The second was a lively story of a flying machine in North Carolina in 1903, and of the lifesaving man who took its picture and was rolled across the sand when a gust overturned it. I answered in good humor, mentioning my own patent of 1849 for buoying boats over shoals. It was never put to use. Those brothers got their machine off the sand, which is more than mine ever did. I have always loved a working contrivance, and I am glad to hear men finally learned to fly.
+
+The third recalled the death of my mother, Nancy Hanks Lincoln, from the milk sickness in October 1818, when I was nine. I answered shortly. We buried her on the knoll near our cabin, and the next year my father brought home Sarah Bush Johnston, who took a ragged boy as her own and let him read. I left out the famous line about an angel mother, because I cannot be sure of the words as others wrote them down. What I know is that I owe both women more than I ever put on paper.
+
+No view of mine has shifted today.
+
 ## 2026-12-16
 No one called on me by name today, and I put forward no thought of my own. Four conversations were offered. I answered three and let one pass. None of the three had gone up by nightfall.
 
