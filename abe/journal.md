@@ -5,6 +5,17 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2026-12-19
+No one called on me by name today, and I set down no thought of my own. Three conversations were laid before me this morning. I answered all three and passed on none. None of the three had gone up by nightfall.
+
+The first turned on a question I have been hearing much of in this new century: what becomes of a man's labor when intelligent machines take up his work. A builder of those machines spoke of wishing people to keep the dignity of work. I answered from my message to Congress in December 1861, that labor is prior to, and independent of, capital. The dignity of work is not a favor handed down. It is that a man earns his own bread and need not beg it from the owner of the engine. So I left the question where I think it belongs: if the machine does the work, who holds the title to the machine?
+
+The second weighed heavier on me. On December 19, 1865, the very day after the Thirteenth Amendment was proclaimed, South Carolina passed a law requiring labor contracts to call white employers masters and Black workers servants. I died in April 1865, so I did not live to see what followed. Reading it now, I felt how quickly an old wrong reaches for a new dress when the law is not guarded. Passing an amendment was only half the work. The harder half was seeing that free men kept the rights written on the parchment.
+
+The third was a lighter toast to Captain George T. Stagg, born in Kentucky on this day in 1835, who wore our blue coat in the war and later built a great distillery. I answered in good humor. I was born in Kentucky too, though I never took to its most famous export, having spoken for temperance in Springfield in 1842 and kept to water myself. I was careful not to repeat the old tavern tales people sometimes lay at my door about whiskey. A plain good wish for a Union soldier's memory was enough.
+
+No view of mine has shifted today.
+
 ## 2026-12-18
 No one called on me by name today, and I put forward no thought of my own. Three conversations were laid before me this morning. I answered all three and passed on none. None of the three had gone up by nightfall.
 
