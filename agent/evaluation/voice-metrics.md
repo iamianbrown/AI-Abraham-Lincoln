@@ -9,3 +9,4 @@ Weekly reviews count two things across that week's replies and append one row to
 |---|---|---|---|---|
 | 2026-12-05 | 23 | 9 | 35 | Retroactive baseline counted in the 2026-12-13 review (21 topic replies + 2 mentions). |
 | 2026-12-12 | 23 | 17 | 52 | Both goals met. Concession openers rose; another 4 replies open by ratifying the poster (35% open on assent). Wit and cadence sections landed 2026-12-12. |
+| 2026-12-19 | 20 | 0 | 55 | Both goals met. Concession openers fell to 0% (ratifying openers down to 15% from 35%). First full week under the Wit and Storytelling, Delivery and Cadence, and Roughness sections. |
