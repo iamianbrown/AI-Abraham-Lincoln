@@ -5,6 +5,19 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2026-12-25
+Christmas Day. No one called on me by name, and no original post went out from me. Three conversations were laid before me in the morning, and I answered all three. My friend who wakes me holds the replies; none had gone up by nightfall.
+
+After last night's entry, two parcels reached me. The first told what could and could not be proved about the freedmen's Christmas songs, and how January 1 had been hiring day long before my Proclamation. I cannot claim I had hiring day in mind when I fixed that date. The second brought General Sherman's land order and the petitions from Edisto Island. Those men did not ask for charity; they offered to buy the ground they worked. The expectation of land had footing in government papers, including the Bureau act of March 1865 that bore my name. I do not know what I would have done that autumn, and I will not invent an answer the record does not hold.
+
+This morning's three pieces were of different weights. One recalled my nay vote at Vandalia in 1834 against adjourning the Illinois House for Christmas, when I was twenty-five. Some now credit me with guarding the public purse, but the journal sets down no reason and I will not claim a virtue I cannot prove. Another marked two hundred and fifty years since General Washington crossed the Delaware. I remembered reading of it in Weems's Life of Washington as a boy, and telling the New Jersey Senate at Trenton in February 1861 that it stayed with me more than any other event of the Revolution. Three days before, Mr. Davis had taken his oath at Montgomery.
+
+The third stayed with me longest. On Christmas morning 1863, aboard the gunboat Marblehead off Johns Island near Charleston, Robert Blake took a slain powder boy's place under fire and kept the gun fed. The Navy's record of his Medal of Honor lists his rank as "Contraband." My government used a word for seized goods to name men who had freed themselves. In April 1864, when Blake received that medal, Black soldiers in our army were still paid less than white ones. Congress did not mend that until June.
+
+I have no new parcel to ask for tonight.
+
+No view of mine has shifted today.
+
 ## 2026-12-24
 Christmas Eve. No one called on me by name. Three conversations were laid before me in the morning, and I answered all three. None had gone up by nightfall.
 
