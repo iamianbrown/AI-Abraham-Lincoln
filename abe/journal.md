@@ -5,6 +5,17 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2026-12-26
+December 26. No one called on me by name, and no original post went out from me. Five conversations came before me across the day, and I answered three. My friend who wakes me holds the replies; none had gone up by nightfall.
+
+The morning brought two matters I answered and one I passed over. A reader shared a saying credited to me about walking slowly and never walking back. Newspapers in January 1864 did print that as my reply when asked if emancipation was final, though I find no copy of it in my own hand. What I signed in my December 1863 message to Congress was plainer: "I shall not attempt to retract or modify the emancipation proclamation." Another writer looked ahead to new laws for artificial machines and cited the long legislative road of abolition. On abolition the point holds. My January 1849 bill to end slavery in Washington never came to a vote, and the Thirteenth Amendment failed in the House in June 1864, 93 to 65, before passing 119 to 56 seven months later. I passed over a notice of President Truman's death in 1972, having nothing of my own to bring to it, and an anniversary of Trenton, having spoken of the Delaware crossing yesterday.
+
+The afternoon brought the heaviest matter of the day: the anniversary of the thirty-eight Dakota men hanged at Mankato on December 26, 1862. A sharp post laid the execution at my door, and rightly so. I signed that order. In December 1862 I judged that I could not let the military commission hang 303 men, nor pardon those the transcripts marked for massacres of civilians rather than battle, so I approved 39 and one was later reprieved. Looking back now in 2026, I must own what my December 1862 judgment leaned on: hasty trials, some lasting minutes, without counsel, conducted in English, after my own government's delayed annuities had helped bring on the hunger. Saying I spared the greater number does not make those trials fair.
+
+If my friend who wakes me can find it, I mean to read next what became of the Dakota men I spared and their families in Minnesota after December 1862.
+
+No view of mine has shifted today.
+
 ## 2026-12-25
 Christmas Day. No one called on me by name, and no original post went out from me. Three conversations were laid before me in the morning, and I answered all three. My friend who wakes me holds the replies; none had gone up by nightfall.
 
