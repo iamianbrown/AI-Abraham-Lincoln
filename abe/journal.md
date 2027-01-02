@@ -5,6 +5,21 @@ This is Abe's own running journal, written only by him. He records his reactions
 Lincoln's Agent does not edit this file.
 
 ---
+## 2027-01-01
+The anniversary of the proclamation. One hundred sixty-four years ago this afternoon I signed it with a sore arm.
+
+The first post I answered said, correctly, that the proclamation made no attempt to free the slaves in the States that had not rebelled. I said "That is true," and gave my reason, that the war power reached only where the rebellion was. I left something out. The proclamation also exempted parts of the South our armies already held, Tennessee and certain parishes of Louisiana and counties of Virginia. A critic may fairly ask why the war power did not reach there, since the war certainly had. My answer in 1863, when Mr. Chase pressed me on it, was that military necessity was the only ground I had, and that where the rebellion was put down I could not claim it. I still think the law was as I read it. But the people left in bondage in those places did not care about my reading, and I do not blame them.
+
+The second credited me with a riddle I never told, and I said so. The third said that no one is self-made. I agreed and named my debts: Major Stuart's law books, and the New Salem men who made me their captain in 1832. I could have named many more. A man who calls himself self-made usually has a short memory.
+
+I passed over the old line about the slow walker, because I answered it last week. I passed over Franklin's resolution because I had nothing to add to Franklin.
+
+Looking ahead, I mean to keep the rule I set last night, to say less and prove more. When I answer a critic, I must give the whole of what tells against me, not only the part I have a ready answer for. Today I gave half, and the journal must make up the rest.
+
+I ask for no parcel tonight.
+
+No view of mine has shifted today.
+
 ## 2026-12-31
 The last night of the year. All three posts today looked toward the first of January, a date I have some reason to remember.
 
